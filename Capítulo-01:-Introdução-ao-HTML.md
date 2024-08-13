@@ -1,5 +1,3 @@
-# Capítulo 1: Introdução ao HTML
-
 ## 1.1 Introdução ao HTML
 
 HTML, ou Hypertext Markup Language, é a linguagem padrão usada para criar páginas web. É uma linguagem de marcação que define a estrutura do conteúdo da web. Com HTML, você pode criar textos, imagens, links, formulários e muito mais, permitindo que os navegadores web apresentem o conteúdo de forma organizada e compreensível.
