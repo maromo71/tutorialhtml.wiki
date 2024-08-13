@@ -1,6 +1,3 @@
-
-# Capítulo 9: Referências de HTML
-
 Referências de HTML são recursos essenciais que fornecem informações detalhadas sobre tags, atributos, eventos, fontes e muito mais. Essas referências são úteis tanto para desenvolvedores iniciantes quanto para os mais experientes.
 
 ## 9.1 Referência de Tags
