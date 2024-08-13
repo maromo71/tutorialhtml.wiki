@@ -1,6 +1,3 @@
-
-# Capítulo 6: Formulários no HTML
-
 Formulários são uma parte crucial da interação do usuário com as páginas web, permitindo a coleta de dados por meio de entradas como texto, botões de seleção, caixas de seleção, e mais.
 
 ## 6.1 Formulários HTML
