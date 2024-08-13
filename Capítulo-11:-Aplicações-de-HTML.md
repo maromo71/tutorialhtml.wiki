@@ -1,6 +1,3 @@
-
-# Capítulo 11: Aplicações de HTML
-
 HTML é uma das linguagens mais utilizadas na web, e suas aplicações são vastas e variadas. Combinado com CSS e JavaScript, HTML forma a base do desenvolvimento web moderno.
 
 ## 11.1 Desenvolvimento de Páginas Web
