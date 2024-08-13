@@ -1,6 +1,3 @@
-
-# Capítulo 10: Exercícios de HTML e Folha de Dicas
-
 Praticar HTML através de exercícios é uma excelente maneira de reforçar o aprendizado e testar seu conhecimento. Além disso, ter uma folha de dicas pode ser muito útil para consultas rápidas enquanto você desenvolve projetos.
 
 ## 10.1 Perguntas de Entrevista
