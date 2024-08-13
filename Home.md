@@ -4,7 +4,7 @@
 
 HTML (Hypertext Markup Language) é a linguagem padrão usada para criar e estruturar páginas da web. Ele é usado para definir a estrutura básica de uma página da web e organizar seu conteúdo, incluindo texto, imagens, links e outros elementos.
 
-[Capítulo 01 - Introdução ao HTML](https://github.com/maromo71/tutorialhtml/wiki/Capítulo-01:-Introdução-ao-HTML)
+- **[Capítulo 01 - Introdução ao HTML](https://github.com/maromo71/tutorialhtml/wiki/Capítulo-01:-Introdução-ao-HTML)
 
 [Capítulo 02 - Formatação no HTML](https://github.com/maromo71/tutorialhtml/wiki/Capítulo-02:-Formatação-no-HTML)
 
