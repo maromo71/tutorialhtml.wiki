@@ -1,6 +1,3 @@
-
-# Capítulo 2: Formatação no HTML
-
 A formatação no HTML permite que você estilize o texto de maneira a melhorar a legibilidade e a apresentação. Isso é feito usando uma variedade de tags que afetam a aparência do texto.
 
 ## 2.1 Tag `<i>`
