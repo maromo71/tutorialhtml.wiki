@@ -8,5 +8,5 @@ HTML (Hypertext Markup Language) é a linguagem padrão usada para criar e estru
 
 [Capítulo 02 - Formatação no HTML](https://github.com/maromo71/tutorialhtml/wiki/Capítulo-02:-Formatação-no-HTML)
 
-[Capítulo 03 - Listas no HTML] (https://github.com/maromo71/tutorialhtml/wiki/Capítulo-03:-Listas-no-HTML)
+[Capítulo 03 - Listas no HTML](https://github.com/maromo71/tutorialhtml/wiki/Capítulo-03:-Listas-no-HTML)
 
