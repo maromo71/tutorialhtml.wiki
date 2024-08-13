@@ -1,6 +1,3 @@
-
-# Capítulo 7: Gráficos no HTML
-
 HTML oferece suporte a gráficos através de elementos como SVG (Scalable Vector Graphics) e Canvas, permitindo que desenvolvedores criem visuais interativos e dinâmicos em páginas web.
 
 ## 7.1 SVG no HTML
