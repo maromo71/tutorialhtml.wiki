@@ -1,6 +1,3 @@
-
-# Capítulo 8: APIs no HTML
-
 APIs (Application Programming Interfaces) são conjuntos de ferramentas e protocolos que permitem que diferentes programas interajam entre si. HTML5 introduziu várias APIs que facilitam a criação de aplicações web interativas e dinâmicas.
 
 ## 8.1 API de Geolocalização
