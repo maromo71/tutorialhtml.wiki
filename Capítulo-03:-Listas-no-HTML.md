@@ -1,6 +1,4 @@
 
-# Capítulo 3: Listas no HTML
-
 Listas são uma maneira de agrupar itens relacionados em uma página web. HTML oferece suporte a vários tipos de listas que podem ser usadas para organizar e apresentar informações de maneira clara e estruturada.
 
 ## 3.1 Listas Ordenadas e Não Ordenadas
