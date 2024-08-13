@@ -10,3 +10,5 @@ HTML (Hypertext Markup Language) é a linguagem padrão usada para criar e estru
 
 [Capítulo 03 - Listas no HTML](https://github.com/maromo71/tutorialhtml/wiki/Capítulo-03:-Listas-no-HTML)
 
+[Capítulo 04 - Tabelas no HTML](https://github.com/maromo71/tutorialhtml/wiki/Capítulo-04:-Tabelas-no-HTML)
+
