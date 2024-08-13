@@ -1,6 +1,3 @@
-
-# Capítulo 5: Links no HTML
-
 Links, ou hiperlinks, são um dos componentes fundamentais da web, permitindo a navegação entre páginas e recursos. Com HTML, você pode criar links para outras páginas, imagens, emails, e muito mais.
 
 ## 5.1 Links de Texto
