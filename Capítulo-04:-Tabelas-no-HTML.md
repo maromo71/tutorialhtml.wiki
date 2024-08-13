@@ -1,6 +1,3 @@
-
-# Capítulo 4: Tabelas no HTML
-
 Tabelas são usadas para organizar dados em linhas e colunas, facilitando a apresentação de informações estruturadas. HTML oferece diversas tags para criar e estilizar tabelas.
 
 ## 4.1 Tag `<table>`
