@@ -1,6 +1,3 @@
-
-# Capítulo 12: Carreiras e Salários
-
 O conhecimento em HTML é fundamental para uma variedade de carreiras no campo do desenvolvimento web e está intimamente ligado ao uso de CSS e JavaScript. Dominar essas tecnologias pode abrir portas para diversas oportunidades de emprego e desenvolvimento profissional.
 
 ## 12.1 HTML Email Developer
